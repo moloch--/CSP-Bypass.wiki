@@ -1,2 +1,2 @@
-### Known Issues 2/2/2016
- * No vulnerability descriptions/details
+### Known Issues 2/5/2016
+ * No highlights in HTTP responses
